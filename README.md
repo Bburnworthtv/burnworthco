@@ -170,7 +170,7 @@ Two pages are written for people looking for this work locally. Both are service
 | Searches like | Page | Where the phrase sits |
 | --- | --- | --- |
 | "contractor SEO San Diego", "SEO for contractors in San Diego", "San Diego contractor SEO", a trade plus "SEO San Diego" | `/contractor-seo-san-diego` | Title, first heading, "Who does contractor SEO in San Diego?", the price heading, the questions |
-| "SEO agency San Diego", "SEO company San Diego", "San Diego SEO", "SEO services San Diego", "local SEO San Diego", "SEO consultant San Diego", "best SEO company San Diego" | `/san-diego-seo` | Title, first heading, "What our San Diego SEO services include", "How to choose an SEO company in San Diego", the questions |
+| "SEO agency San Diego", "SEO company San Diego", "San Diego SEO", "SEO services San Diego", "local SEO San Diego", "SEO consultant San Diego", "best SEO company San Diego" | `/san-diego-seo` | Title, first heading, "What our SEO services include", "How to choose an SEO company in San Diego", the questions |
 
 `/contractor-seo` stays the page for "SEO for contractors" with no place in the search, and links to the local page.
 
