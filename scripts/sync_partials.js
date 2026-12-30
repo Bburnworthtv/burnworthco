@@ -45,6 +45,7 @@ const PHONE_HREF = 'tel:+12088812382';
 const PHONE_TEXT = '(208) 881-2382';
 const BOOKING = 'https://calendly.com/bburnworthtv/30min';
 const INSTAGRAM = 'https://www.instagram.com/burnworthco/';
+const LINKEDIN = 'https://www.linkedin.com/company/burnworthco/';
 // The two pages about working in San Diego County.
 const SAN_DIEGO = '/san-diego-seo';
 const SAN_DIEGO_CONTRACTORS = '/contractor-seo-san-diego';
@@ -127,7 +128,7 @@ function footer(route, variant) {
       </div>
       <div class="footer-col">
         <p class="footer-title">Contact</p>
-        <a href="mailto:${EMAIL}">${EMAIL}</a><a href="${PHONE_HREF}">${PHONE_TEXT}</a><a href="${BOOKING}">Book a call</a><a href="${INSTAGRAM}" rel="me noopener">Instagram</a>
+        <a href="mailto:${EMAIL}">${EMAIL}</a><a href="${PHONE_HREF}">${PHONE_TEXT}</a><a href="${BOOKING}">Book a call</a><a href="${INSTAGRAM}" rel="me noopener">Instagram</a><a href="${LINKEDIN}" rel="me noopener">LinkedIn</a>
       </div>
     </div>
     ${legal}
