@@ -387,11 +387,13 @@ function area(route) {
       <figcaption class="area-key"><span class="key-home">Burnworth Co., Oceanside</span><span class="key-client">Clients in Valley Center and San Marcos</span></figcaption>
     </figure>
     <div class="area-places">
-      <h3>Anywhere in <em>San Diego County.</em></h3>
+      ${route === SAN_DIEGO ? `<h3>Two North County <em>clients.</em></h3>
+      <p>In Valley Center, we built a site for <a href="/work-top-tier-custom-floors">Top Tier Custom Floors</a> that shows homeowners how the crew installs hardwood.</p>
+      <p>In San Marcos, <a href="/work">Model Home, Inc.</a> shows visitors what a kitchen remodel can involve, from a cabinet refresh to a new layout.</p>` : `<h3>Anywhere in <em>San Diego County.</em></h3>
       <p>Our desk is in Oceanside. Our clients include Top Tier Custom Floors in Valley Center and Model Home, Inc. in San Marcos. We take on ${who} in any of these places, and in the rest of the county.</p>
       <dl class="area-list">
         ${regions}
-      </dl>
+      </dl>`}
     </div>
   </div>`;
 }
